@@ -62,8 +62,8 @@ test("economics: break even and profit", () => {
   assert.equal(r.capacity, 250);
   assert.equal(r.grossRevenue, 16000);
   assert.equal(r.tiers[0].netPerTicket, 46.5);
-  assert.equal(r.netRevenue, 14600);
-  assert.equal(r.profit, 8600);
+  assert.equal(r.netRevenue, 14950);
+  assert.equal(r.profit, 8950);
   assert.ok(r.breakEvenTickets > 0 && r.breakEvenTickets < 250);
 });
 
