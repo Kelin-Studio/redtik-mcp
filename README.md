@@ -143,7 +143,8 @@ This repo holds the client configuration, two skills (`npx skills add Kelin-Stud
   <a href="https://github.com/Kelin-Studio/kelin-mcp">Kelin Studio</a> &nbsp;&middot;&nbsp;
   <a href="https://github.com/Kelin-Studio/makanbox-mcp">Makan Box</a> &nbsp;&middot;&nbsp;
   <a href="https://github.com/Kelin-Studio/nus-mcp">NUS Maps</a> &nbsp;&middot;&nbsp;
-  <b>RedTik</b>
+  <b>RedTik</b> &nbsp;&middot;&nbsp;
+  <a href="https://github.com/Kelin-Studio/viza-mcp">VIZA</a>
 </p>
 
 <p align="center">
