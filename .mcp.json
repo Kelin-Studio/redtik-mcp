@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "redtik": {
+      "type": "http",
+      "url": "https://redtik.io/mcp/public"
+    }
+  }
+}

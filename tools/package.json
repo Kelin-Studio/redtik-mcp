@@ -1,0 +1,13 @@
+{
+  "name": "redtik-tools",
+  "version": "1.0.0",
+  "description": "Free local event tools for AI agents: ICS, schema.org Event JSON-LD, event page checker, ticket QR tokens, pricing. No account, no network.",
+  "type": "module",
+  "license": "MIT",
+  "bin": { "redtik-tools": "src/mcp-server.js" },
+  "files": ["src", "THIRD_PARTY_NOTICES.md"],
+  "scripts": { "test": "node --test test/" },
+  "engines": { "node": ">=20" },
+  "repository": "https://github.com/Kelin-Studio/redtik-mcp",
+  "homepage": "https://redtik.io/developers"
+}

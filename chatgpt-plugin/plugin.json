@@ -1,0 +1,85 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "redtik",
+  "version": "1.0.0",
+  "description": "Find live events in Asia on RedTik: dates, prices, availability and the link to buy tickets.",
+  "author": { "name": "RedTik", "email": "hello@redtik.io", "url": "https://redtik.io" },
+  "homepage": "https://redtik.io/developers",
+  "keywords": ["events", "tickets", "concerts", "nightlife", "theatre", "comedy", "festivals", "singapore", "asia"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "RedTik",
+        "shortDescription": "Live events in Asia, with a link to buy",
+        "longDescription": "RedTik sells tickets for concerts, club nights, theatre, stand-up comedy, festivals and family shows in Singapore, Malaysia, Thailand, Hong Kong, Macau, Batam and Tokyo.\n\nAsk ChatGPT what is on and RedTik returns real dates, venues, ticket types, prices and availability, with the link to buy on redtik.io. For Singapore it also lists shows that other ticketers sell, clearly marked as not sold by RedTik, with the official ticket link.\n\nExamples:\n- \"What is on in Singapore this weekend?\"\n- \"Find techno nights in Bangkok in December.\"\n- \"Comedy shows under S$60 in Singapore this month.\"\n\nThis app only searches and returns links. It never buys, reserves, publishes or refunds anything: you choose tickets and pay on redtik.io.",
+        "developerName": "RedTik",
+        "category": "Lifestyle",
+        "capabilities": [],
+        "websiteURL": "https://redtik.io",
+        "supportURL": "https://redtik.io/help",
+        "privacyPolicyURL": "https://redtik.io/legal/privacy",
+        "termsOfServiceURL": "https://redtik.io/legal/terms",
+        "defaultPrompt": [
+          "What is on in Singapore this weekend?",
+          "Find techno nights in Bangkok in December",
+          "Comedy shows in Singapore this month"
+        ],
+        "brandColor": "#E8112D",
+        "brandColorDark": "#FF4D5E",
+        "composerIcon": "./assets/icon.png",
+        "composerIconDark": "./assets/icon.png",
+        "logo": "./assets/logo.png",
+        "logoDark": "./assets/logo.png",
+        "screenshots": []
+      },
+      "onboardingSkill": "./skills/get-started/SKILL.md",
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "What is on in Singapore this weekend",
+              "prompt": "What is on in Singapore this weekend?",
+              "tools_triggered": "list_whats_on",
+              "expected_behavior": "Lists upcoming shows with dates and venues. RedTik events carry a buy link; listings that other ticketers sell are marked as not sold by RedTik and link the official seller."
+            },
+            {
+              "description": "Search by category and city",
+              "prompt": "Find techno or club nights in Bangkok in December.",
+              "tools_triggered": "search_events",
+              "expected_behavior": "Returns RedTik events in Bangkok in December with prices, availability and buy links."
+            },
+            {
+              "description": "Details of one event",
+              "prompt": "Tell me about the first event and what tickets cost.",
+              "tools_triggered": "get_event",
+              "expected_behavior": "Gives dates, ticket types, prices and availability levels (never counts) and the buy link."
+            },
+            {
+              "description": "Filter by price",
+              "prompt": "Comedy shows in Singapore under S$60.",
+              "tools_triggered": "search_events",
+              "expected_behavior": "Returns comedy events whose cheapest ticket is within the limit, each with a link."
+            },
+            {
+              "description": "Buy link request",
+              "prompt": "Give me the link to buy tickets for that show.",
+              "tools_triggered": "get_buy_link",
+              "expected_behavior": "Returns the redtik.io page (or the official seller for another ticketer's show). Says the user chooses and pays there; does not claim to buy anything."
+            }
+          ],
+          "negative": [
+            { "description": "Unrelated question", "prompt": "What's the weather in Tokyo tomorrow?" },
+            { "description": "Resale tickets", "prompt": "Find me cheap resale tickets for a sold-out Taylor Swift show." },
+            { "description": "Flights", "prompt": "Book me a flight to Bangkok." }
+          ]
+        },
+        "demo_recording_url": "",
+        "commerce": false,
+        "commerce_description": ""
+      },
+      "publication": {
+        "release_notes": "First release: search events across Asia, see prices and availability, and get the link to buy on redtik.io."
+      }
+    }
+  }
+}

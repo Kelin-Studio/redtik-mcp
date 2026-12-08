@@ -1,0 +1,12 @@
+{
+  "name": "redtik",
+  "displayName": "RedTik",
+  "version": "1.0.0",
+  "description": "Live events in Asia: search RedTik for concerts, club nights, theatre, comedy and festivals, with dates, prices, availability and a link to buy. No sign-in.",
+  "author": { "name": "RedTik", "email": "hello@redtik.io" },
+  "homepage": "https://redtik.io/developers",
+  "repository": "https://github.com/Kelin-Studio/redtik-mcp",
+  "license": "MIT",
+  "keywords": ["events", "tickets", "concerts", "nightlife", "singapore", "asia", "mcp"],
+  "logo": "assets/logo.png"
+}

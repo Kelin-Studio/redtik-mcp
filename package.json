@@ -1,0 +1,10 @@
+{
+  "name": "redtik-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Live events in Asia from RedTik, in any MCP app. Remote server, no sign-in for discovery.",
+  "homepage": "https://redtik.io/developers",
+  "repository": "https://github.com/Kelin-Studio/redtik-mcp",
+  "license": "MIT",
+  "author": "RedTik <hello@redtik.io>"
+}

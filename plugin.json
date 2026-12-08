@@ -1,0 +1,27 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "redtik",
+  "version": "1.0.0",
+  "description": "Live events in Asia from RedTik: search concerts, club nights, theatre, comedy, festivals and family shows, see dates, prices and availability, and get the link to buy. Bundles the RedTik MCP server (remote, no sign-in) and the redtik skill.",
+  "author": {
+    "name": "RedTik",
+    "email": "hello@redtik.io",
+    "url": "https://redtik.io"
+  },
+  "homepage": "https://redtik.io/developers",
+  "repository": "https://github.com/Kelin-Studio/redtik-mcp",
+  "license": "MIT",
+  "keywords": ["events", "tickets", "concerts", "nightlife", "theatre", "comedy", "festivals", "singapore", "asia", "mcp"],
+  "extensions": {
+    "io.redtik": {
+      "mcp": {
+        "public": "https://redtik.io/mcp/public",
+        "account": "https://redtik.io/mcp",
+        "serverCard": "https://redtik.io/.well-known/mcp/server-card.json"
+      },
+      "feed": "https://github.com/Kelin-Studio/sg-events-feed",
+      "llms": "https://redtik.io/llms.txt",
+      "agents": "https://redtik.io/agents.md"
+    }
+  }
+}

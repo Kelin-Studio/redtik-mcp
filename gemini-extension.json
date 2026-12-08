@@ -1,0 +1,11 @@
+{
+  "name": "redtik",
+  "version": "1.0.0",
+  "description": "Live events in Asia: search RedTik for concerts, club nights, theatre, comedy and festivals, with dates, prices, availability and a link to buy. No sign-in.",
+  "mcpServers": {
+    "redtik": {
+      "httpUrl": "https://redtik.io/mcp/public"
+    }
+  },
+  "contextFileName": "skills/redtik/SKILL.md"
+}

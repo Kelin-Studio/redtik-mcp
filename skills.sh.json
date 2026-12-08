@@ -1,0 +1,11 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "RedTik",
+      "description": "Find live events in Asia and get a link to buy tickets on RedTik, over MCP. Organiser help for RedTik accounts.",
+      "skills": ["redtik", "redtik-organiser"]
+    }
+  ]
+}

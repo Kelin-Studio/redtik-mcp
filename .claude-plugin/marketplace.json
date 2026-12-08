@@ -1,0 +1,14 @@
+{
+  "name": "redtik",
+  "owner": { "name": "RedTik", "email": "hello@redtik.io" },
+  "plugins": [
+    {
+      "name": "redtik",
+      "source": "./",
+      "description": "Live events in Asia from RedTik: dates, prices, availability and a link to buy. No sign-in.",
+      "version": "1.0.0",
+      "category": "lifestyle",
+      "keywords": ["events", "tickets", "concerts", "nightlife", "singapore", "asia"]
+    }
+  ]
+}

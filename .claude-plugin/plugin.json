@@ -1,0 +1,10 @@
+{
+  "name": "redtik",
+  "version": "1.0.0",
+  "description": "Live events in Asia from RedTik: dates, prices, availability and a link to buy. No sign-in.",
+  "author": { "name": "RedTik", "email": "hello@redtik.io", "url": "https://redtik.io" },
+  "homepage": "https://redtik.io/developers",
+  "repository": "https://github.com/Kelin-Studio/redtik-mcp",
+  "license": "MIT",
+  "keywords": ["events", "tickets", "concerts", "nightlife", "singapore", "asia"]
+}

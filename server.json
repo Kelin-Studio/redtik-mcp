@@ -1,0 +1,12 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.redtik/mcp",
+  "title": "RedTik",
+  "description": "Find live events in Asia and get a link to buy tickets on redtik.io. Public discovery, no sign-in.",
+  "version": "1.0.0",
+  "websiteUrl": "https://redtik.io/developers",
+  "repository": { "url": "https://github.com/Kelin-Studio/redtik-mcp", "source": "github" },
+  "remotes": [
+    { "type": "streamable-http", "url": "https://redtik.io/mcp/public" }
+  ]
+}
